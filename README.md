@@ -29,6 +29,22 @@ It runs on free AI models (OpenRouter), so there's nothing to pay for.
 
 ---
 
+## See it in action
+
+**1. An admin describes the server:**
+
+<img src="screenshots/prompt-modal.png" alt="The prompt modal, asking for a theme and optional tone" width="500">
+
+**2. The AI designs it, and shows a preview — nothing is created yet:**
+
+<img src="screenshots/preview.png" alt="Preview of the generated categories, channels, and roles" width="600">
+
+**3. Approve to build it for real, or Cancel and nothing happens:**
+
+<img src="screenshots/preview-buttons.png" alt="Approve & Build or Cancel buttons" width="400">
+
+---
+
 ## Setting it up
 
 This isn't something you copy-paste by hand. Open your bot's project in an AI
